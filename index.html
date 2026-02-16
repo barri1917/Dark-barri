@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booster Imperial</title>
+
+<style>
+    body{
+        background-color:#000;
+        color:#fff;
+        font-family: Arial, Helvetica, sans-serif;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        margin:0;
+    }
+
+    .container{
+        background:#111;
+        padding:30px;
+        border-radius:15px;
+        width:320px;
+        box-shadow:0 0 20px rgba(0,0,0,0.8);
+        text-align:center;
+    }
+
+    h1{
+        margin-bottom:25px;
+        font-size:22px;
+        letter-spacing:1px;
+    }
+
+    .option{
+        display:flex;
+        align-items:center;
+        margin:12px 0;
+        cursor:pointer;
+    }
+
+    .option input{
+        margin-right:10px;
+        width:18px;
+        height:18px;
+        accent-color:#00ff88;
+    }
+
+    .btn{
+        margin-top:25px;
+        padding:12px;
+        width:100%;
+        border:none;
+        border-radius:10px;
+        background:linear-gradient(45deg,#00ff88,#00ccff);
+        color:#000;
+        font-weight:bold;
+        font-size:15px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        opacity:0.85;
+        transform:scale(1.03);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Booster Imperial</h1>
+
+    <label class="option">
+        <input type="checkbox" id="booster">
+        Booster
+    </label>
+
+    <label class="option">
+        <input type="checkbox" id="ram">
+        Limpiar RAM
+    </label>
+
+    <label class="option">
+        <input type="checkbox" id="optimizar">
+        Optimizar celular
+    </label>
+
+    <label class="option">
+        <input type="checkbox" id="rendimiento">
+        Optimizar para mayor rendimiento
+    </label>
+
+    <label class="option">
+        <input type="checkbox" id="max">
+        Booster Max
+    </label>
+
+    <button class="btn" onclick="aplicarBooster()">Aplicar</button>
+</div>
+
+<script>
+function aplicarBooster(){
+    alert("Funciones enviadas a Java para procesamiento avanzado 🚀");
+}
+</script>
+
+</body>
+</html>
